@@ -28,7 +28,6 @@
 
 <p align="center"><a href="https://github.com/MaxVoicesDeveloper/kvan-comments"><img src="assets/project-kvan.svg" width="100%" alt="Комментарии для kvan.tech. React. Мой дизайн и код. Открыть исходники." /></a></p>
 
-<p align="center"><img src="assets/lofi-window.gif" width="640" alt="Тихий вечер у окна: дождь, свеча и пиксельный свет." /></p>
 
 <p align="center"><img src="assets/coffee.svg" width="100%" alt="На кофеёк" /></p>
 <p align="center"><a href="https://yoomoney.ru/to/4100119687850922"><img src="assets/coffee-button.svg" width="480" alt="Оставить на кофе. Сумма на твой выбор. Открыть ЮMoney." /></a></p>
