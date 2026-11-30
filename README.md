@@ -22,7 +22,7 @@
 <p align="center"><img src="assets/projects.svg" width="100%" alt="Проекты" /></p>
 
 <p align="center"><a href="https://github.com/MaxVoicesDeveloper/stroydvor-karbolit"><img src="assets/project-stroydvor.svg" width="100%" alt="СтройДвор на Карболите. Сайт строительного магазина. Коммерческий проект. Открыть исходники." /></a></p>
-<p align="center"><a href="https://stroydvor.vercel.app"><img src="assets/live-stroydvor.svg" width="256" alt="Посмотреть сайт СтройДвор на Карболите" /></a></p>
+
 
 <p align="center"><a href="https://github.com/MaxVoicesDeveloper/darya-atelier"><img src="assets/project-darya.svg" width="100%" alt="Ателье DAR’YA. Сайт для ателье. Проект по бартеру. Открыть исходники." /></a></p>
 
